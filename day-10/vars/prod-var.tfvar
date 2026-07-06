@@ -1,0 +1,8 @@
+cidr_block = "10.1.0.0/16"
+project = "cbz"
+env = "prod"
+pub_cidr = "10.1.0.0/20"
+pri_cidr = "10.1.16.0/20"
+ami = "ami-0fb110df4c5094d21"
+instance_type = "c7i-flex.large"
+key_name = "datadog"
